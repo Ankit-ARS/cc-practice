@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x:*)",
+      "Bash(./hn-top10.sh)",
+      "Bash(curl --version)",
+      "Bash(apt-cache show:*)",
+      "Bash(sudo apt-get:*)",
+      "Bash(jq --version)",
+      "Bash(bash -n hn-top10.sh)",
+      "Bash(bash -n hn-summary.sh)",
+      "Bash(bash -n test.sh)",
+      "Bash(./test.sh)",
+      "Bash(shellcheck --version)"
+    ]
+  }
+}
